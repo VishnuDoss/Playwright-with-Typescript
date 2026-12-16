@@ -23,7 +23,6 @@ jobs:
         with:
           name: blob-report
           path: blob-report
-
   merge-reports:
     if: always()
     needs: [playwright-tests]
